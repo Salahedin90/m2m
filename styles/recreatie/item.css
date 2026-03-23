@@ -1,0 +1,391 @@
+body {
+    background-image: url(../../media/images/bg/bg_recreatie.png);
+}
+#photoGridContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden; 
+}
+
+.photoGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 30px; 
+    width:1600px; 
+    max-width: none; 
+}
+
+
+
+.photoBox {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.photoBox:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.photoBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+#seriesgrid1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.seriesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 400px); 
+    gap: 40px; 
+    width: fit-content; 
+}
+
+.photoBox {
+    width: 300px; 
+    height: 250px; 
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+#gamePopup {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+}
+
+#popupContent {
+    background: #222;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    max-width: 600px;
+    width: 90%;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 80px;
+    opacity: 0.5;
+    color: white;
+    user-select: none;
+    cursor: pointer;
+}
+
+.close-button:hover {
+    opacity: 1;
+}
+
+#popupMain {
+    width: fit-content;
+    height: fit-content;
+
+    margin-top: 50px;
+    text-align: center;
+}
+#popupMain img {
+    max-width: 90%;
+    margin-bottom: 20px; 
+    border-radius: 15px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); 
+}
+
+#popupMain img + img { 
+    width: 40%; 
+    margin-top: 10px; 
+    margin-bottom: 20px; 
+}
+
+
+/* Stijlvolle Play Button */
+#playButton {
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    background: linear-gradient(135deg, #ff5722, #e91e63);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease, box-shadow 0.2s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+#playButton:hover {
+    background: linear-gradient(135deg, #e91e63, #ff5722);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4), 0 3px 6px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+#playButton:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Glanzend Effect */
+#playButton::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+    opacity: 0.3;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+    border-radius: 50px;
+}
+
+#playButton:hover::after {
+    transform: scaleX(1);
+}
+
+audio {
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    background: #333; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: none;
+    outline: none;
+    position: relative;
+    padding: 5px;
+}
+
+
+audio::-webkit-media-controls-panel {
+    background-color: #333; 
+    border-radius: 10px;
+}
+
+audio::-webkit-media-controls-play-button {
+    background-color: #ff4d4d; 
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+audio::-webkit-media-controls-play-button:hover {
+    background-color: #e60000; 
+}
+
+audio::-webkit-media-controls-volume-slider {
+    background-color: #555; 
+    border-radius: 5px;
+}
+
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display {
+    color: #fff; 
+}
+
+
+audio::-webkit-progress-bar {
+    background-color: #444;
+    border-radius: 5px;
+    height: 8px;
+}
+
+audio::-webkit-progress-value {
+    background-color: #ff4d4d; 
+    border-radius: 5px;
+}
+
+
+audio {
+    margin-top: 20px;
+}
+
+#ebooksgrid {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.EBOOKGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 400px); 
+    gap: 40px; 
+    width: fit-content;
+}
+
+.photoBox1 {
+    width: 300px; 
+    height: 250px;
+    aspect-ratio: 1 / 1; 
+    background-color: #000000; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    overflow: hidden; 
+    transition: transform 0.3s ease; 
+}
+
+.photoBox1 img {
+    width: 100%; 
+    height: 100%;
+    object-fit: contain; 
+    object-position: center; 
+    background-color: #000; 
+}
+
+.photoBox1:hover {
+    transform: scale(1.05); 
+   cursor: pointer;
+}
+
+
+
+#videogrid {
+    width: 1700px;
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+}
+
+.VideosGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 400px); 
+    gap: 40px; 
+    width: fit-content; 
+}
+
+/* Update your existing popup styles */
+#gamePopup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+#popupMain {
+    background: #222;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 80%;
+    position: relative;
+}
+
+#popupVideo {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    z-index: 1001;
+}
+
+.close-button:hover {
+    color: #ff4d4d;
+}
+
+
+.photoBox {
+    cursor: pointer;
+}
+
+.photoBox video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+#popupBackground1 {
+    display: none; /* Verborgen totdat de pop-up wordt geactiveerd */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Donkere overlay */
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#popupContent1 {
+    background-color: rgb(36, 36, 36);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+#popupClose1 {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: black;
+}
+
+#popupText {
+    font-size: 25px;
+}

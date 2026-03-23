@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Frontier App - Tickets</title>
+
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/tickets.css">
+</head>
+<body>
+    
+    <!-- Header/Navigatiebalk -->
+    <header>
+        <div id="logoBox">
+            <img src="../media/images/logo_rfsa.png" alt="Red Frontier Space Agency Logo" onclick="location.replace('../index.html')">
+        </div>
+
+        <div class="navbar-font" id="navBox">
+            <div class="navItem" id="ni1" onclick="location.replace('informatie.html')">Informatie</div>
+            <div class="navItem" id="ni2" onclick="location.replace('faciliteiten.html')">Faciliteiten</div>
+            <div class="navItem" id="ni3" onclick="location.replace('recreatie.html')">Recreatie</div>
+            <div class="navItem" id="ni4" onclick="location.replace('tickets.html')">Tickets</div>
+            <div class="navItem" id="ni5" onclick="location.replace('overOns.html')">Over Ons</div>
+        </div>
+
+        <div id="footerBox">
+            <div>
+                <p>Astral Innovation Studios</p>
+
+                <div id="nameBox">
+                    <div class="nameRow">
+                        <p>Tayrin</p>
+                        <p class="divider">|</p>
+                        <p>Salah</p>
+                    </div>
+                    <div class="nameRow">
+                        <p>Fabiana</p>
+                        <p class="divider">|</p>
+                        <p>Emilios</p>
+                    </div>
+                </div>
+
+                <p>Red Frontier Space Agency</p>
+
+                <p id="year">2025</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pagina-inhoud -->
+    <main>
+        <div id="titleOuterBox">
+            <div class="title-font" id="titleInnerBox">
+                Red Frontier
+                <div class="vert-line" id="titleDivider"></div>
+                Tickets
+            </div>
+        </div>
+
+        <div id="contentBox">
+            <div id="gameBox">
+                <div id="gameBoxLeft">
+                    <div id="gameSystemBox" class="title-font">Red Frontier Space Agency</div>
+                    <div class="hor-line horInfoLine"></div>
+                    <div id="gameBottomBox">
+                        <div id="gameInfoBox">
+                            <p id="gameInfo">
+                                <strong>Welkom bij de Red Frontier Space Agency</strong><br><br>  
+
+<strong>Maak deel uit van een revolutionaire missie naar Mars en beleef een once-in-a-lifetime avontuur!</strong><br>  
+<strong>De Red Frontier Space Agency biedt je de kans om als pionier de ruimte te verkennen en te helpen bij het opbouwen van een nieuwe toekomst op de rode planeet.</strong><br>  
+<strong>Onze deskundige crew zorgt voor een veilige en onvergetelijke reis, terwijl jij geniet van fascinerende activiteiten zoals marswandelingen, het bouwen van bases en het ontdekken van het mysterieuze landschap.</strong><br><br>  
+
+<strong>Waarom Mars?</strong><br>  
+<strong>Mars, met zijn gigantische vulkanen en uitgestrekte canyons, biedt ongekende mogelijkheden voor de toekomst van de mensheid.</strong><br>  
+<strong>Wetenschappers geloven dat er ooit water was en misschien zelfs leven.</strong><br>  
+<strong>Door Mars te koloniseren zetten we een belangrijke stap in ruimteverkenning en creëren we een nieuwe thuis voor toekomstige generaties.</strong><br><br>  
+
+<strong>Wat kun je verwachten?</strong><br>  
+<strong>Geniet aan boord van onze faciliteiten zoals een bibliotheek, fitnessruimte en kids club.</strong><br>  
+<strong>Neem deel aan wetenschappelijke experimenten en leer alles over het leven op Mars.</strong><br>  
+<strong>Doe mee aan unieke activiteiten zoals marswandelingen, het besturen van een rover en zero-gravity sporten.</strong><br><br>  
+
+<strong>Klaar voor avontuur?</strong><br>  
+<strong>De toekomst wacht op jou aan boord van de Red Frontier Space Agency!</strong><br>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tickets Bestellen Knop -->
+                    <div id="ticketButtonContainer">
+                        <button id="ticketButton" onclick="orderTickets()">Tickets Bestellen</button>
+                    </div>
+                </div>
+
+                <div class="vert-line vertInfoLine"></div>
+
+                <div id="gameBoxRight">
+                    <img src="../media/images/tickets/onderweg.png" alt="Ruimteschip onderweg naar Mars" id="gameImg">
+                </div>
+            </div>
+        </div>
+
+<!-- Ticket Pop-up Formulier -->
+<div id="ticketPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <h2>Bestel Je Ticket</h2>
+        <form id="ticketForm">
+            <label for="name">Naam:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <div id="adultTickets">
+                <label for="adultTicketsCount">Aantal Volwassenen Tickets:</label>
+                <input type="number" id="adultTicketsCount" name="adultTicketsCount" min="0" value="0">
+            </div>
+
+            <div id="childTickets">
+                <label for="childTicketsCount">Aantal Kinderen Tickets:</label>
+                <input type="number" id="childTicketsCount" name="childTicketsCount" min="0" value="0">
+            </div>
+
+            <p class="price-info">Prijs per Volwassene: <b>60k</b> | Prijs per Kind: <b>30k</b></p>
+            <p class="price-info">Met helm en extra ruimte spullen: <b>+20k</b></p>
+            <p class="price-info">* De "k" betekent duizend. Dus 60k is gelijk aan 60.000.</p>
+
+            <label for="extras">
+                <input type="checkbox" id="extras" name="extras"> Helm en extra ruimte spullen toevoegen
+            </label>
+
+            <button type="submit">Bestellen</button>
+        </form>
+    </div>
+</div>
+
+
+<script src="../scripts/ticket.js/ticket.js"></script>
+
+    </main>
+
+    
+
+</body>
+</html>

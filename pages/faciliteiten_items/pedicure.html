@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pedicure</title>
+
+    <link rel="stylesheet" href="../../styles/main.css">
+    <style>
+        /* General body and html styles */
+        html, body {
+            background-image: url(../../media/images/faciliteiten/pedicure.png);
+            height: 100%; 
+            margin: 0; 
+            display: flex;
+            justify-content: center; 
+            align-items: center; 
+            background-color: #f0f0f0; 
+        }
+
+        #contentBox {
+            width: 90%; 
+            height: 70%;
+            background-color: #333;
+            border-radius: 25px; 
+            display: flex;
+            justify-content: center; /* Centers horizontally */
+            text-align: center;
+            color: white;
+            padding: 50px;
+            margin: 0 auto; /* Center the box itself */
+
+        }
+        #leftBox {
+            width: 60%;
+            position: relative;
+        }
+        #rightBox {
+            width: 40%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #rightBox img {
+            width: 100%;
+        }
+
+        #returnButton {
+            
+            padding: 10px 20px;
+            font-size: 1em;
+            color: white;
+            background-color: #555; /* Button background color */
+            border: none; /* Removes default border */
+            border-radius: 5px; /* Rounded corners */
+            cursor: pointer; /* Changes cursor to pointer on hover */
+            transition: background-color 0.3s ease; /* Smooth hover effect */
+
+            position: absolute;
+            bottom: 50px;
+        }
+
+        #returnButton:hover {
+            background-color: #777; /* Darker color on hover */
+        }
+
+        #contentBox h1 {
+            font-size: 2em;
+        }
+
+        #contentImage{
+            border-radius: 10%;
+            width: 40%;
+            height: 60%;
+        }
+
+        .ptext{
+            margin-top: 20%;
+            text-align: left;
+            padding-right: 10%;
+
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar Code -->
+    <header>
+        <div id="logoBox">
+            <img src="../../media/images/logo_rfsa.png" alt="Red Frontier Space Agency Logo" onclick="location.replace('../../index.html')">
+        </div>
+
+        <div class="navbar-font" id="navBox">
+            <div class="navItem" id="ni1" onclick="location.replace('../informatie.html')">Informatie</div>
+            <div class="navItem" id="ni2" onclick="location.replace('../faciliteiten.html')">Faciliteiten</div>
+            <div class="navItem" id="ni3" onclick="location.replace('../recreatie.html')">Recreatie</div>
+            <div class="navItem" id="ni4" onclick="location.replace('../tickets.html')">Tickets</div>
+            <div class="navItem" id="ni5" onclick="location.replace('../overOns.html')">Over Ons</div>
+        </div>
+
+        <div id="footerBox">
+            <div>
+                <p>Astral Innovation Studios</p>
+
+                <div id="nameBox">
+                    <div class="nameRow">
+                        <p>Tayrin</p>
+                        <p class="divider">|</p>
+                        <p>Salah</p>
+                    </div>
+                    <div class="nameRow">
+                        <p>Fabiana</p>
+                        <p class="divider">|</p>
+                        <p>Emilios</p>
+                    </div>
+                </div>
+
+                <p>Red Frontier Space Agency</p>
+
+                <p id="year">2025</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Title -->
+        <div id="titleOuterBox">
+            <div class="title-font" id="titleInnerBox">
+                Red Frontier
+                <div class="vert-line" id="titleDivider"></div>
+                Pedicure
+            </div>
+        </div>
+
+        <!-- Page Content -->
+        <div id="contentBox">
+          
+            <div id="leftBox">
+                <h1>Welcome to pedicure!</h1>
+                <p class="ptext">A pedicure room is a haven for relaxation and self-care. It’s a cozy, calming space where your feet receive the care they deserve. From soothing soaks to precise nail care and gentle massages, a pedicure room offers a luxurious experience that leaves your feet feeling soft, refreshed, and rejuvenated.</p>
+                <button id="returnButton" onclick="location.href='../faciliteiten.html'">Return</button>
+            </div>
+            <div id="rightBox">
+                <img src="../../media/images/faciliteiten/pedicure.png" alt="pedicure" id="contentImage">
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

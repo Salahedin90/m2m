@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Frontier App - Recreatie</title>
+
+    <link rel="stylesheet" href="../../styles/main.css">
+    <link rel="stylesheet" href="../../styles/recreatie/item.css">
+</head>
+<body>
+    
+    <!-- Left/Header/Navigation Bar Code -->
+    <header>
+        <div id="logoBox">
+            <img src="../../media/images/logo_rfsa.png" alt="Red Frontier Space Agency Logo" onclick="location.replace('../../index.html')">
+        </div>
+
+        <div class="navbar-font" id="navBox">
+            <div class="navItem" id="ni1" onclick="location.replace('../informatie.html')">Informatie</div>
+            <div class="navItem" id="ni2" onclick="location.replace('../faciliteiten.html')">Faciliteiten</div>
+            <div class="navItem" id="ni3" onclick="location.replace('../recreatie.html')">Recreatie</div>
+            <div class="navItem" id="ni4" onclick="location.replace('../tickets.html')">Tickets</div>
+            <div class="navItem" id="ni5" onclick="location.replace('../overOns.html')">Over Ons</div>
+        </div>
+
+        <div id="footerBox">
+            <div>
+                <p>Astral Innovation Studios</p>
+
+                <div id="nameBox">
+                    <div class="nameRow">
+                        <p>Tayrin</p>
+                        <p class="divider">|</p>
+                        <p>Salah</p>
+                    </div>
+                    <div class="nameRow">
+                        <p>Fabiana</p>
+                        <p class="divider">|</p>
+                        <p>Emilios</p>
+                    </div>
+                </div>
+
+                <p>Red Frontier Space Agency</p>
+
+                <p id="year">2025</p>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Page Content Code -->
+    <main>
+        <div id="titleOuterBox">
+            <div class="title-font" id="titleInnerBox">
+                Red Frontier
+                <div class="vert-line" id="titleDivider"></div>
+                Recreatie
+            </div>
+        </div>
+    
+        <div id="secondTitleOuterBox">
+            <div class="title-font" id="secondTitleInnerBox">
+                E Books :Selectie
+            </div>
+        </div>
+    
+        <div id="ebooksgrid">
+            <div class="EBOOKGrid">
+                <div class="photoBox1"><img src="../../media/images/ebooksimages/levenvaneenloser.webp" alt="Het leven van een loser"></div>
+                <div class="photoBox1"><img src="../../media/images/ebooksimages/dagboekvaneenmuts.jpg" alt="Het dagboek van een muts"></div>
+                <div class="photoBox1"><img src="../../media/images/ebooksimages/harrypotter.jpeg" alt="Harry potter"></div>
+                <div class="photoBox1"><img src="../../media/images/ebooksimages/lordoftherings.jpg" alt="The lord of the rings"></div>
+                <div class="photoBox1"><img src="../../media/images/ebooksimages/dewaanzinnigeboomhut.jpg" alt="De waanzinnige boomhut"></div>
+                <div class="photoBox1"><img src="../../media/images/ebooksimages/Sjakieendechocoladefabriek.jpg" alt="Sjakie en de chocoladefabriek"></div>
+            </div>
+        </div>
+        <div id="contentBox"></div>
+        <!-- Popup -->
+        <div id="popupBackground1" style="display: none;">
+            <div id="popupContent1">
+                <span id="popupClose1">&times;</span>
+                <p id="popupText"></p>
+            </div>
+        </div>
+        
+
+    </main>
+    <script src="../../scripts/ebooks.js"></script>
+</body>
+</html>

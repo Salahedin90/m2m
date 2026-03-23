@@ -1,0 +1,331 @@
+/* General body styling */
+body {
+    background-image: url(../../media/images/bg/bg_faciliteiten.jpg);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Faciliteit 1 */
+.faciliteit1 {
+    width: 19.79%; /* 380px / 1920px */
+    height: 25.63%; /* 300px / 1920px */
+    border: 1.56% solid #333; /* 30px / 1920px */
+    border-radius: 10%; 
+    padding: 0.52%; /* 10px / 1920px */
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2); /* 2px, 2px, 8px / 1920px */
+    color: white;
+
+    /* Positioning vam box*/
+    position: absolute;
+    top: 20%; 
+    left: 21.35%; 
+}
+
+.factexth1 {
+    position: absolute;
+    top: 6.50%; /* 10px / 1920px */
+    left: 6%; /* 30px / 1920px */
+    font-size: 120.%; /* 30px / 1920px */
+}
+
+.factextp1 {
+    position: absolute;
+    top: 30.13%; /* 60px / 1920px */
+    left: 6%; /* 30px / 1920px */
+}
+.fotosauna{
+    background-image: url(../../media/images/faciliteiten/sauna.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+    
+
+   position: absolute;
+    width: 90%;
+    height: 50%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* Faciliteit 2 */
+.faciliteit2 {
+    width: 19.79%; /* 380px / 1920px */
+    height: 25.63%; /* 300px / 1920px */
+    border: 1.56% solid #333; /* 30px / 1920px */
+    border-radius: 10%; /* 50px / 1920px */
+    padding: 0.52%; 
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2);
+    color: white;
+
+    
+    position: absolute;
+    top: 20%; 
+    left: 47.4%; 
+}
+
+.factexth2 {
+    position: absolute;
+    top: 6.50%; 
+    left: 6%; 
+    font-size: 120.%; 
+}
+
+.factextp2 {
+    position: absolute;
+    top: 30.13%; 
+    left: 6%; 
+}
+.fotomassage{
+    background-image: url(../../media/images/faciliteiten/massage.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+
+   position: absolute;
+    width: 90%;
+    height: 50%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Faciliteit 3 */
+.faciliteit3 {
+    width: 19.79%; /* 380px / 1920px */
+    height: 25.63%; /* 300px / 1920px */
+    border: 1.56% solid #333; /* 30px / 1920px */
+    border-radius: 10%; /* 50px / 1920px */
+    padding: 0.52%; 
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2);
+    color: white;
+
+    
+    position: absolute;
+    top: 47%; 
+    left: 21.35%;
+}
+
+.factexth3 {
+    position: absolute;
+    top: 6.50%; 
+    left: 6%; 
+    font-size: 120.%; 
+}
+
+.factextp3 {
+    position: absolute;
+    top: 30.13%; 
+    left: 6%; 
+}
+.fotopedicure{
+    background-image: url(../../media/images/faciliteiten/pedicure.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+
+   position: absolute;
+    width: 90%;
+    height: 50%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Faciliteit 4 */
+.faciliteit4 {
+    width: 19.79%; /* 380px / 1920px */
+    height: 25.63%; /* 300px / 1920px */
+    border: 1.56% solid #333; /* 30px / 1920px */
+    border-radius: 10%; /* 50px / 1920px */; 
+    padding: 0.52%; 
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2);
+    color: white;
+
+  
+    position: absolute;
+    top: 47%; 
+    left: 47.4%;
+}
+
+.factexth4 {
+    position: absolute;
+    top: 6.50%; 
+    left: 6%;
+    font-size: 200.%; 
+}
+
+.factextp4 {
+    position: absolute;
+    top: 30.13%; 
+    left: 6%; 
+}
+.fotoBibliotheek{
+    background-image: url(../../media/images/faciliteiten/bibliotheek.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+
+   position: absolute;
+    width: 90%;
+    height: 50%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+/* Faciliteit 5 */
+.faciliteit5 {
+    width: 19.79%; /* 380px / 1920px */
+    height: 25.63%; /* 300px / 1920px */
+    border: 1.56% solid #333; /* 30px / 1920px */
+    border-radius: 10%; /* 50px / 1920px */; 
+    padding: 0.52%; 
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2);
+    color: white;
+
+    
+    position: absolute;
+    top: 74%; 
+    left: 21.35%;
+}
+
+.factexth5 {
+    position: absolute;
+    top: 6.50%; 
+    left: 6%; 
+    font-size: 200.%; 
+}
+
+.factextp5 {
+    position: absolute;
+    top: 30.13%; 
+    left: 6%; 
+}
+.fotofitness{
+    background-image: url(../../media/images/faciliteiten/fitness.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+
+   position: absolute;
+    width: 90%;
+    height: 50%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Faciliteit 6 */
+.faciliteit6 {
+    width: 19.79%; /* 380px / 1920px */
+    height: 25.63%; /* 300px / 1920px */
+    border: 1.56% solid #333; /* 30px / 1920px */
+    border-radius: 10%; /* 50px / 1920px */; 
+    padding: 0.52%; 
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2);
+    color: white;
+
+
+    position: absolute;
+    top: 74%; 
+    left: 47.4%;
+}
+
+.factexth6 {
+    position: absolute;
+    top: 6.50%; 
+    left: 6%; 
+    font-size: 150.%; 
+}
+
+.factextp6 {
+    position: absolute;
+    top: 30.13%; 
+    left: 6%; 
+}
+.fotokids{
+    background-image: url(../../media/images/faciliteiten/kidsclub.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+
+   position: absolute;
+    width: 90%;
+    height: 50%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Menu */
+.menu {
+    width: 23.44%; /* 450px / 1920px */
+    height: 78.85%; /* 910px / 1920px */
+    border: 1.56% solid #333;
+    border-radius: 9%; 
+    padding: 0.52%; 
+    background-color: #333;
+    box-shadow: 0.1% 0.1% 0.42% rgba(0, 0, 0, 0.2);
+    color: white;
+
+    /* Positioning */
+    position: absolute;
+    top: 20.42%; 
+    left: 72%; /* 1500px / 1920px */
+}
+
+.menuh1 {
+    position: absolute;
+    top: 2.50%; /* 10px / 1920px */
+    left: 6%; /* 30px / 1920px */
+    font-size: 150.%; /* 30px / 1920px */
+}
+
+.menup1 {
+    position: absolute;
+    top: 8%; 
+    left: 6%; 
+}
+
+.fotomenu{
+    background-image: url(../../media/images/faciliteiten/eetmenu.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10%;
+
+   position: absolute;
+    width: 90%;
+    height: 85%;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+a {
+    text-decoration: none; /* Removes underline */
+    color: inherit; /* Inherits color from parent */
+    display: block; /* Makes the link cover the entire div or title */
+}
+
+a:hover {
+    color: #f0c040; /* Highlight color on hover */
+    transition: color 0.3s ease;
+}
